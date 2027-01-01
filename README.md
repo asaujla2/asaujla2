@@ -9,7 +9,7 @@
 
 ## Armanjit Singh Aujla (Arman)
 
-**CS (AI) @ UAlberta | Aspiring ML Engineer | Founder, NorthCited**
+**CS (AI) @ UAlberta | Aspiring ML Engineer**
 
 [![Email](https://img.shields.io/badge/Email-asaujla2%40ualberta.ca-0d1117?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asaujla2@ualberta.ca)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](LINKEDIN_URL)
